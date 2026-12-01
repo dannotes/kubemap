@@ -1,44 +1,44 @@
 {
-  "total": 4987,
-  "golden": 607,
-  "regular": 4130,
+  "total": 5013,
+  "golden": 616,
+  "regular": 4147,
   "ambassadors": 302,
   "countryCount": 116,
   "topCountries": [
     {
       "name": "India",
-      "count": 500,
+      "count": 502,
       "golden": 44,
       "flag": "🇮🇳"
     },
     {
       "name": "United States",
-      "count": 439,
+      "count": 441,
       "golden": 67,
       "flag": "🇺🇸"
     },
     {
       "name": "Germany",
-      "count": 283,
-      "golden": 47,
+      "count": 284,
+      "golden": 48,
       "flag": "🇩🇪"
     },
     {
       "name": "France",
-      "count": 275,
+      "count": 277,
       "golden": 25,
       "flag": "🇫🇷"
     },
     {
       "name": "Netherlands",
-      "count": 232,
-      "golden": 26,
+      "count": 233,
+      "golden": 28,
       "flag": "🇳🇱"
     },
     {
       "name": "Japan",
-      "count": 209,
-      "golden": 42,
+      "count": 210,
+      "golden": 45,
       "flag": "🇯🇵"
     },
     {
@@ -50,32 +50,32 @@
     {
       "name": "South Korea",
       "count": 172,
-      "golden": 19,
+      "golden": 21,
       "flag": "🇰🇷"
     },
     {
       "name": "Poland",
-      "count": 169,
+      "count": 170,
       "golden": 20,
       "flag": "🇵🇱"
     },
     {
       "name": "Canada",
-      "count": 146,
+      "count": 147,
       "golden": 14,
       "flag": "🇨🇦"
     },
     {
-      "name": "Singapore",
-      "count": 126,
-      "golden": 10,
-      "flag": "🇸🇬"
-    },
-    {
       "name": "Brazil",
-      "count": 125,
+      "count": 127,
       "golden": 11,
       "flag": "🇧🇷"
+    },
+    {
+      "name": "Singapore",
+      "count": 127,
+      "golden": 10,
+      "flag": "🇸🇬"
     },
     {
       "name": "Switzerland",
@@ -84,28 +84,28 @@
       "flag": "🇨🇭"
     },
     {
+      "name": "Turkey",
+      "count": 113,
+      "golden": 12,
+      "flag": "🇹🇷"
+    },
+    {
       "name": "Vietnam",
       "count": 112,
-      "golden": 10,
+      "golden": 11,
       "flag": "🇻🇳"
     },
     {
-      "name": "Turkey",
-      "count": 110,
-      "golden": 12,
-      "flag": "🇹🇷"
+      "name": "Spain",
+      "count": 87,
+      "golden": 9,
+      "flag": "🇪🇸"
     },
     {
       "name": "Norway",
       "count": 86,
       "golden": 21,
       "flag": "🇳🇴"
-    },
-    {
-      "name": "Spain",
-      "count": 85,
-      "golden": 9,
-      "flag": "🇪🇸"
     },
     {
       "name": "Australia",
@@ -198,16 +198,16 @@
       "flag": "🇭🇰"
     },
     {
+      "name": "Thailand",
+      "count": 34,
+      "golden": 5,
+      "flag": "🇹🇭"
+    },
+    {
       "name": "Bulgaria",
       "count": 34,
       "golden": 3,
       "flag": "🇧🇬"
-    },
-    {
-      "name": "Thailand",
-      "count": 33,
-      "golden": 5,
-      "flag": "🇹🇭"
     },
     {
       "name": "Belgium",
@@ -234,16 +234,16 @@
       "flag": "🇮🇪"
     },
     {
+      "name": "Hungary",
+      "count": 31,
+      "golden": 6,
+      "flag": "🇭🇺"
+    },
+    {
       "name": "Bangladesh",
       "count": 29,
       "golden": 1,
       "flag": "🇧🇩"
-    },
-    {
-      "name": "Hungary",
-      "count": 29,
-      "golden": 6,
-      "flag": "🇭🇺"
     },
     {
       "name": "Mexico",
@@ -282,6 +282,12 @@
       "flag": "🇱🇰"
     },
     {
+      "name": "Slovakia",
+      "count": 20,
+      "golden": 2,
+      "flag": "🇸🇰"
+    },
+    {
       "name": "Costa Rica",
       "count": 20,
       "golden": 2,
@@ -292,12 +298,6 @@
       "count": 19,
       "golden": 0,
       "flag": "🇲🇦"
-    },
-    {
-      "name": "Slovakia",
-      "count": 19,
-      "golden": 2,
-      "flag": "🇸🇰"
     },
     {
       "name": "Pakistan",
@@ -355,7 +355,7 @@
     },
     {
       "name": "Serbia",
-      "count": 13,
+      "count": 14,
       "golden": 0,
       "flag": "🇷🇸"
     },
@@ -390,6 +390,12 @@
       "flag": "🇰🇪"
     },
     {
+      "name": "Philippines",
+      "count": 10,
+      "golden": 0,
+      "flag": "🇵🇭"
+    },
+    {
       "name": "Lithuania",
       "count": 10,
       "golden": 2,
@@ -400,6 +406,12 @@
       "count": 10,
       "golden": 3,
       "flag": "🇱🇺"
+    },
+    {
+      "name": "Myanmar",
+      "count": 10,
+      "golden": 1,
+      "flag": "🇲🇲"
     },
     {
       "name": "Slovenia",
@@ -414,22 +426,10 @@
       "flag": "🇯🇴"
     },
     {
-      "name": "Philippines",
-      "count": 9,
-      "golden": 0,
-      "flag": "🇵🇭"
-    },
-    {
       "name": "Dominican Republic",
       "count": 9,
       "golden": 1,
       "flag": "🇩🇴"
-    },
-    {
-      "name": "Myanmar",
-      "count": 9,
-      "golden": 1,
-      "flag": "🇲🇲"
     },
     {
       "name": "Chile",
@@ -714,14 +714,14 @@
       "golden": 3
     },
     {
-      "name": "Sopra Steria",
-      "count": 32,
-      "golden": 9
+      "name": "Red Hat",
+      "count": 34,
+      "golden": 7
     },
     {
-      "name": "Red Hat",
+      "name": "Sopra Steria",
       "count": 32,
-      "golden": 7
+      "golden": 10
     },
     {
       "name": "Capgemini",
@@ -745,7 +745,7 @@
     },
     {
       "name": "Ericsson",
-      "count": 15,
+      "count": 16,
       "golden": 3
     },
     {
@@ -764,17 +764,17 @@
       "golden": 1
     },
     {
+      "name": "IBM",
+      "count": 14,
+      "golden": 1
+    },
+    {
       "name": "Accenture",
       "count": 14,
       "golden": 0
     },
     {
       "name": "Hewlett Packard Enterprise",
-      "count": 13,
-      "golden": 1
-    },
-    {
-      "name": "IBM",
       "count": 13,
       "golden": 1
     },
@@ -821,7 +821,12 @@
     {
       "name": "Samsung SDS",
       "count": 8,
-      "golden": 1
+      "golden": 2
+    },
+    {
+      "name": "Grafana Labs",
+      "count": 8,
+      "golden": 2
     },
     {
       "name": "Nutanix",
@@ -847,11 +852,6 @@
       "name": "Dell Technologies",
       "count": 7,
       "golden": 0
-    },
-    {
-      "name": "Grafana Labs",
-      "count": 7,
-      "golden": 2
     },
     {
       "name": "National Australia Bank",
@@ -2041,7 +2041,7 @@
     {
       "name": "CJ OliveNetworks",
       "count": 2,
-      "golden": 0
+      "golden": 1
     },
     {
       "name": "The Japan Research Institute, Limited",
@@ -2156,7 +2156,7 @@
     {
       "name": "Panasonic Connect Co., Ltd.",
       "count": 2,
-      "golden": 1
+      "golden": 2
     },
     {
       "name": "CyberAgent, Inc.",
@@ -2579,6 +2579,11 @@
       "golden": 0
     },
     {
+      "name": "SGK",
+      "count": 1,
+      "golden": 0
+    },
+    {
       "name": "Tech My Team",
       "count": 1,
       "golden": 0
@@ -2946,7 +2951,7 @@
     {
       "name": "adesso SE",
       "count": 1,
-      "golden": 0
+      "golden": 1
     },
     {
       "name": "Freelance - Crossover Engineering B.V.",
@@ -3255,6 +3260,11 @@
     },
     {
       "name": "NDB Bank",
+      "count": 1,
+      "golden": 0
+    },
+    {
+      "name": "Kyocera Document Solutions Europe",
       "count": 1,
       "golden": 0
     },
@@ -3974,6 +3984,11 @@
       "golden": 0
     },
     {
+      "name": "Bank Pekao S.A.",
+      "count": 1,
+      "golden": 0
+    },
+    {
       "name": "Zone 5 Tech",
       "count": 1,
       "golden": 0
@@ -4670,6 +4685,11 @@
     },
     {
       "name": "GitLab",
+      "count": 1,
+      "golden": 0
+    },
+    {
+      "name": "vCluster",
       "count": 1,
       "golden": 0
     },
@@ -5384,6 +5404,11 @@
       "golden": 0
     },
     {
+      "name": "Playlist (Mindbody)",
+      "count": 1,
+      "golden": 0
+    },
+    {
       "name": "Growe",
       "count": 1,
       "golden": 1
@@ -5505,6 +5530,11 @@
     },
     {
       "name": "Simbirsoft",
+      "count": 1,
+      "golden": 0
+    },
+    {
+      "name": "DevOps/SRE",
       "count": 1,
       "golden": 0
     },
@@ -6929,6 +6959,11 @@
       "golden": 0
     },
     {
+      "name": "Amdocs Philippines Inc",
+      "count": 1,
+      "golden": 0
+    },
+    {
       "name": "Bank of America",
       "count": 1,
       "golden": 0
@@ -7360,6 +7395,11 @@
     },
     {
       "name": "Redhat India Pvt Ltd",
+      "count": 1,
+      "golden": 0
+    },
+    {
+      "name": "Oracle Netherlands",
       "count": 1,
       "golden": 0
     },
@@ -10887,14 +10927,14 @@
   "topCities": [
     {
       "name": "Singapore",
-      "count": 123,
+      "count": 124,
       "golden": 10,
       "country": "Singapore",
       "flag": "🇸🇬"
     },
     {
       "name": "Tokyo",
-      "count": 107,
+      "count": 108,
       "golden": 18,
       "country": "Japan",
       "flag": "🇯🇵"
@@ -10902,7 +10942,7 @@
     {
       "name": "Seoul",
       "count": 95,
-      "golden": 11,
+      "golden": 12,
       "country": "South Korea",
       "flag": "🇰🇷"
     },
@@ -10950,7 +10990,7 @@
     },
     {
       "name": "Hyderabad",
-      "count": 45,
+      "count": 46,
       "golden": 0,
       "country": "India",
       "flag": "🇮🇳"
@@ -10970,6 +11010,13 @@
       "flag": "🇨🇦"
     },
     {
+      "name": "Ankara",
+      "count": 38,
+      "golden": 6,
+      "country": "Turkey",
+      "flag": "🇹🇷"
+    },
+    {
       "name": "Riyadh",
       "count": 37,
       "golden": 5,
@@ -10977,25 +11024,18 @@
       "flag": "🇸🇦"
     },
     {
-      "name": "Berlin",
-      "count": 36,
-      "golden": 7,
-      "country": "Germany",
-      "flag": "🇩🇪"
-    },
-    {
       "name": "Istanbul",
-      "count": 36,
+      "count": 37,
       "golden": 3,
       "country": "Turkey",
       "flag": "🇹🇷"
     },
     {
-      "name": "Ankara",
+      "name": "Berlin",
       "count": 36,
-      "golden": 6,
-      "country": "Turkey",
-      "flag": "🇹🇷"
+      "golden": 7,
+      "country": "Germany",
+      "flag": "🇩🇪"
     },
     {
       "name": "Melbourne",
@@ -11068,6 +11108,13 @@
       "flag": "🇧🇩"
     },
     {
+      "name": "Mumbai",
+      "count": 26,
+      "golden": 3,
+      "country": "India",
+      "flag": "🇮🇳"
+    },
+    {
       "name": "Sofia",
       "count": 26,
       "golden": 2,
@@ -11089,18 +11136,18 @@
       "flag": "🇩🇰"
     },
     {
-      "name": "Mumbai",
-      "count": 25,
-      "golden": 3,
-      "country": "India",
-      "flag": "🇮🇳"
-    },
-    {
       "name": "Zurich",
       "count": 24,
       "golden": 2,
       "country": "Switzerland",
       "flag": "🇨🇭"
+    },
+    {
+      "name": "Budapest",
+      "count": 24,
+      "golden": 4,
+      "country": "Hungary",
+      "flag": "🇭🇺"
     },
     {
       "name": "Austin",
@@ -11122,13 +11169,6 @@
       "golden": 4,
       "country": "Thailand",
       "flag": "🇹🇭"
-    },
-    {
-      "name": "Budapest",
-      "count": 23,
-      "golden": 4,
-      "country": "Hungary",
-      "flag": "🇭🇺"
     },
     {
       "name": "Dublin",
@@ -11231,10 +11271,10 @@
     {
       "name": "Yokohama",
       "count": 16,
-      "golden": 3,
+      "golden": 5,
       "country": "Japan",
       "flag": "🇯🇵"
     }
   ],
-  "generatedAt": "2026-11-30T06:42:24.267Z"
+  "generatedAt": "2026-12-01T15:19:48.995Z"
 }
