@@ -1,7 +1,7 @@
 {
-  "total": 5013,
+  "total": 5014,
   "golden": 616,
-  "regular": 4147,
+  "regular": 4148,
   "ambassadors": 302,
   "countryCount": 116,
   "topCountries": [
@@ -31,7 +31,7 @@
     },
     {
       "name": "Netherlands",
-      "count": 233,
+      "count": 234,
       "golden": 28,
       "flag": "🇳🇱"
     },
@@ -11276,5 +11276,5 @@
       "flag": "🇯🇵"
     }
   ],
-  "generatedAt": "2026-12-01T15:19:48.995Z"
+  "generatedAt": "2026-12-02T20:41:43.410Z"
 }
