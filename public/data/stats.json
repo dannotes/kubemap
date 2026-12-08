@@ -1,7 +1,7 @@
 {
   "total": 5058,
-  "golden": 616,
-  "regular": 4192,
+  "golden": 622,
+  "regular": 4186,
   "ambassadors": 302,
   "countryCount": 116,
   "topCountries": [
@@ -14,13 +14,13 @@
     {
       "name": "United States",
       "count": 444,
-      "golden": 67,
+      "golden": 68,
       "flag": "🇺🇸"
     },
     {
       "name": "Germany",
       "count": 286,
-      "golden": 48,
+      "golden": 49,
       "flag": "🇩🇪"
     },
     {
@@ -38,7 +38,7 @@
     {
       "name": "Japan",
       "count": 210,
-      "golden": 45,
+      "golden": 46,
       "flag": "🇯🇵"
     },
     {
@@ -80,7 +80,7 @@
     {
       "name": "Switzerland",
       "count": 123,
-      "golden": 14,
+      "golden": 15,
       "flag": "🇨🇭"
     },
     {
@@ -164,7 +164,7 @@
     {
       "name": "Portugal",
       "count": 44,
-      "golden": 6,
+      "golden": 7,
       "flag": "🇵🇹"
     },
     {
@@ -182,7 +182,7 @@
     {
       "name": "Austria",
       "count": 36,
-      "golden": 5,
+      "golden": 6,
       "flag": "🇦🇹"
     },
     {
@@ -761,7 +761,7 @@
     {
       "name": "Hewlett Packard Enterprise",
       "count": 14,
-      "golden": 1
+      "golden": 2
     },
     {
       "name": "HPE",
@@ -5221,7 +5221,7 @@
     {
       "name": "CTBTO Preparatory Commission",
       "count": 1,
-      "golden": 0
+      "golden": 1
     },
     {
       "name": "WebEye",
@@ -9916,7 +9916,7 @@
     {
       "name": "TSYS, A Global Payments Company",
       "count": 1,
-      "golden": 0
+      "golden": 1
     },
     {
       "name": "Total System Services LLC",
@@ -10691,7 +10691,7 @@
     {
       "name": "BEGASOFT AG",
       "count": 1,
-      "golden": 0
+      "golden": 1
     },
     {
       "name": "KubeShuttle",
@@ -11030,7 +11030,7 @@
     {
       "name": "Tokyo",
       "count": 108,
-      "golden": 18,
+      "golden": 19,
       "country": "Japan",
       "flag": "🇯🇵"
     },
@@ -11317,14 +11317,14 @@
     {
       "name": "Bern",
       "count": 19,
-      "golden": 2,
+      "golden": 3,
       "country": "Switzerland",
       "flag": "🇨🇭"
     },
     {
       "name": "Vienna",
       "count": 19,
-      "golden": 2,
+      "golden": 3,
       "country": "Austria",
       "flag": "🇦🇹"
     },
@@ -11371,5 +11371,5 @@
       "flag": "🇯🇵"
     }
   ],
-  "generatedAt": "2026-12-07T06:45:19.030Z"
+  "generatedAt": "2026-12-08T10:25:32.387Z"
 }
