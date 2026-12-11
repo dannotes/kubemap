@@ -1,9 +1,9 @@
 {
-  "total": 4601,
-  "golden": 622,
-  "regular": 3721,
-  "ambassadors": 302,
-  "countryCount": 115,
+  "total": 4592,
+  "golden": 620,
+  "regular": 3715,
+  "ambassadors": 301,
+  "countryCount": 114,
   "topCountries": [
     {
       "name": "India",
@@ -25,7 +25,7 @@
     },
     {
       "name": "France",
-      "count": 256,
+      "count": 257,
       "golden": 25,
       "flag": "🇫🇷"
     },
@@ -37,8 +37,8 @@
     },
     {
       "name": "Japan",
-      "count": 196,
-      "golden": 46,
+      "count": 194,
+      "golden": 45,
       "flag": "🇯🇵"
     },
     {
@@ -55,7 +55,7 @@
     },
     {
       "name": "South Korea",
-      "count": 156,
+      "count": 151,
       "golden": 21,
       "flag": "🇰🇷"
     },
@@ -85,7 +85,7 @@
     },
     {
       "name": "Vietnam",
-      "count": 109,
+      "count": 108,
       "golden": 11,
       "flag": "🇻🇳"
     },
@@ -109,7 +109,7 @@
     },
     {
       "name": "Australia",
-      "count": 72,
+      "count": 73,
       "golden": 8,
       "flag": "🇦🇺"
     },
@@ -150,16 +150,16 @@
       "flag": "🇸🇦"
     },
     {
-      "name": "Denmark",
-      "count": 41,
-      "golden": 12,
-      "flag": "🇩🇰"
-    },
-    {
       "name": "Portugal",
       "count": 41,
       "golden": 7,
       "flag": "🇵🇹"
+    },
+    {
+      "name": "Denmark",
+      "count": 40,
+      "golden": 12,
+      "flag": "🇩🇰"
     },
     {
       "name": "Tunisia",
@@ -190,12 +190,6 @@
       "count": 32,
       "golden": 8,
       "flag": "🇺🇦"
-    },
-    {
-      "name": "Hong Kong",
-      "count": 31,
-      "golden": 6,
-      "flag": "🇭🇰"
     },
     {
       "name": "Indonesia",
@@ -232,6 +226,12 @@
       "count": 31,
       "golden": 7,
       "flag": "🇧🇪"
+    },
+    {
+      "name": "Hong Kong",
+      "count": 30,
+      "golden": 5,
+      "flag": "🇭🇰"
     },
     {
       "name": "Bangladesh",
@@ -654,12 +654,6 @@
       "flag": "🇨🇮"
     },
     {
-      "name": "French Polynesia",
-      "count": 1,
-      "golden": 0,
-      "flag": "🇵🇫"
-    },
-    {
       "name": "Montenegro",
       "count": 1,
       "golden": 0,
@@ -873,6 +867,11 @@
       "golden": 2
     },
     {
+      "name": "Freelance",
+      "count": 6,
+      "golden": 2
+    },
+    {
       "name": "Fidelity Investments",
       "count": 5,
       "golden": 2
@@ -921,11 +920,6 @@
       "name": "National Australia Bank",
       "count": 5,
       "golden": 0
-    },
-    {
-      "name": "Freelance",
-      "count": 5,
-      "golden": 2
     },
     {
       "name": "Netcloud AG",
@@ -1178,11 +1172,6 @@
       "golden": 1
     },
     {
-      "name": "bespinglobal",
-      "count": 3,
-      "golden": 0
-    },
-    {
       "name": "PS Cloud Services",
       "count": 3,
       "golden": 0
@@ -1314,11 +1303,6 @@
     },
     {
       "name": "Claranet",
-      "count": 2,
-      "golden": 0
-    },
-    {
-      "name": "NTT DATA",
       "count": 2,
       "golden": 0
     },
@@ -1678,11 +1662,6 @@
       "golden": 1
     },
     {
-      "name": "kt cloud",
-      "count": 2,
-      "golden": 0
-    },
-    {
       "name": "Kroescontrol",
       "count": 2,
       "golden": 1
@@ -1751,11 +1730,6 @@
       "name": "Five9",
       "count": 2,
       "golden": 1
-    },
-    {
-      "name": "Amazon Web Services (AWS)",
-      "count": 2,
-      "golden": 0
     },
     {
       "name": "Devoteam Innovative Tech",
@@ -1839,11 +1813,6 @@
     },
     {
       "name": "Magalu Cloud",
-      "count": 2,
-      "golden": 0
-    },
-    {
-      "name": "SK AX",
       "count": 2,
       "golden": 0
     },
@@ -2013,6 +1982,11 @@
       "golden": 1
     },
     {
+      "name": "bespinglobal",
+      "count": 2,
+      "golden": 0
+    },
+    {
       "name": "Bechtle",
       "count": 2,
       "golden": 0
@@ -2039,11 +2013,6 @@
     },
     {
       "name": "Mirantis",
-      "count": 2,
-      "golden": 1
-    },
-    {
-      "name": "cVation",
       "count": 2,
       "golden": 1
     },
@@ -2434,6 +2403,11 @@
     },
     {
       "name": "SCIAM",
+      "count": 1,
+      "golden": 0
+    },
+    {
+      "name": "NTT DATA",
       "count": 1,
       "golden": 0
     },
@@ -7308,11 +7282,6 @@
       "golden": 0
     },
     {
-      "name": "Panasonic R&D center VietNam",
-      "count": 1,
-      "golden": 0
-    },
-    {
       "name": "MoMo (M_Service)",
       "count": 1,
       "golden": 0
@@ -8043,12 +8012,12 @@
       "golden": 1
     },
     {
-      "name": "Tietoevry Banking",
+      "name": "Senior Solutions Engineer",
       "count": 1,
       "golden": 0
     },
     {
-      "name": "Senior Solutions Engineer",
+      "name": "Amazon Web Services (AWS)",
       "count": 1,
       "golden": 0
     },
@@ -8708,6 +8677,11 @@
       "golden": 0
     },
     {
+      "name": "cVation",
+      "count": 1,
+      "golden": 1
+    },
+    {
       "name": "framewarden GmbH",
       "count": 1,
       "golden": 0
@@ -8731,6 +8705,11 @@
       "name": "SKTelecom",
       "count": 1,
       "golden": 1
+    },
+    {
+      "name": "SK AX",
+      "count": 1,
+      "golden": 0
     },
     {
       "name": "Profelis Bilişim",
@@ -8779,6 +8758,11 @@
     },
     {
       "name": "EQUAL",
+      "count": 1,
+      "golden": 0
+    },
+    {
+      "name": "kt cloud",
       "count": 1,
       "golden": 0
     },
@@ -10185,7 +10169,7 @@
     },
     {
       "name": "Seoul",
-      "count": 87,
+      "count": 84,
       "golden": 12,
       "country": "South Korea",
       "flag": "🇰🇷"
@@ -10289,13 +10273,6 @@
       "flag": "🇹🇼"
     },
     {
-      "name": "Hong Kong",
-      "count": 31,
-      "golden": 6,
-      "country": "Hong Kong",
-      "flag": "🇭🇰"
-    },
-    {
       "name": "Melbourne",
       "count": 31,
       "golden": 2,
@@ -10315,6 +10292,13 @@
       "golden": 4,
       "country": "Netherlands",
       "flag": "🇳🇱"
+    },
+    {
+      "name": "Hong Kong",
+      "count": 30,
+      "golden": 5,
+      "country": "Hong Kong",
+      "flag": "🇭🇰"
     },
     {
       "name": "Munich",
@@ -10380,13 +10364,6 @@
       "flag": "🇧🇬"
     },
     {
-      "name": "Copenhagen",
-      "count": 22,
-      "golden": 2,
-      "country": "Denmark",
-      "flag": "🇩🇰"
-    },
-    {
       "name": "Zurich",
       "count": 22,
       "golden": 2,
@@ -10413,6 +10390,13 @@
       "golden": 4,
       "country": "Thailand",
       "flag": "🇹🇭"
+    },
+    {
+      "name": "Copenhagen",
+      "count": 21,
+      "golden": 2,
+      "country": "Denmark",
+      "flag": "🇩🇰"
     },
     {
       "name": "Stockholm",
@@ -10520,5 +10504,5 @@
       "flag": "🇩🇪"
     }
   ],
-  "generatedAt": "2026-12-10T13:50:42.158Z"
+  "generatedAt": "2026-12-11T15:05:18.036Z"
 }
