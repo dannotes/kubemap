@@ -1,7 +1,7 @@
 {
-  "total": 4644,
+  "total": 4647,
   "golden": 622,
-  "regular": 3764,
+  "regular": 3767,
   "ambassadors": 302,
   "countryCount": 115,
   "topCountries": [
@@ -235,7 +235,7 @@
     },
     {
       "name": "Ireland",
-      "count": 28,
+      "count": 29,
       "golden": 2,
       "flag": "🇮🇪"
     },
@@ -378,6 +378,12 @@
       "flag": "🇳🇿"
     },
     {
+      "name": "Belarus",
+      "count": 10,
+      "golden": 1,
+      "flag": "🇧🇾"
+    },
+    {
       "name": "Lithuania",
       "count": 10,
       "golden": 2,
@@ -400,12 +406,6 @@
       "count": 9,
       "golden": 0,
       "flag": "🇯🇴"
-    },
-    {
-      "name": "Belarus",
-      "count": 9,
-      "golden": 1,
-      "flag": "🇧🇾"
     },
     {
       "name": "Philippines",
@@ -582,6 +582,12 @@
       "flag": "🇹🇿"
     },
     {
+      "name": "Cote d'Ivoire",
+      "count": 2,
+      "golden": 1,
+      "flag": "🇨🇮"
+    },
+    {
       "name": "Lebanon",
       "count": 2,
       "golden": 0,
@@ -646,12 +652,6 @@
       "count": 1,
       "golden": 0,
       "flag": "🇹🇬"
-    },
-    {
-      "name": "Cote d'Ivoire",
-      "count": 1,
-      "golden": 1,
-      "flag": "🇨🇮"
     },
     {
       "name": "French Polynesia",
@@ -10108,6 +10108,11 @@
       "golden": 0
     },
     {
+      "name": "ITRex Group",
+      "count": 1,
+      "golden": 0
+    },
+    {
       "name": "Distributed",
       "count": 1,
       "golden": 0
@@ -10600,5 +10605,5 @@
       "flag": "🇩🇪"
     }
   ],
-  "generatedAt": "2026-12-12T14:15:32.998Z"
+  "generatedAt": "2026-12-13T12:13:27.930Z"
 }
