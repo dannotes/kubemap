@@ -1,7 +1,7 @@
 {
   "total": 4644,
-  "golden": 622,
-  "regular": 3764,
+  "golden": 632,
+  "regular": 3754,
   "ambassadors": 302,
   "countryCount": 115,
   "topCountries": [
@@ -20,7 +20,7 @@
     {
       "name": "Germany",
       "count": 272,
-      "golden": 49,
+      "golden": 50,
       "flag": "🇩🇪"
     },
     {
@@ -32,13 +32,13 @@
     {
       "name": "Netherlands",
       "count": 220,
-      "golden": 28,
+      "golden": 30,
       "flag": "🇳🇱"
     },
     {
       "name": "Japan",
       "count": 198,
-      "golden": 46,
+      "golden": 47,
       "flag": "🇯🇵"
     },
     {
@@ -86,7 +86,7 @@
     {
       "name": "Switzerland",
       "count": 113,
-      "golden": 15,
+      "golden": 17,
       "flag": "🇨🇭"
     },
     {
@@ -104,7 +104,7 @@
     {
       "name": "Norway",
       "count": 79,
-      "golden": 21,
+      "golden": 23,
       "flag": "🇳🇴"
     },
     {
@@ -140,7 +140,7 @@
     {
       "name": "Egypt",
       "count": 45,
-      "golden": 5,
+      "golden": 6,
       "flag": "🇪🇬"
     },
     {
@@ -320,7 +320,7 @@
     {
       "name": "Slovakia",
       "count": 15,
-      "golden": 2,
+      "golden": 3,
       "flag": "🇸🇰"
     },
     {
@@ -715,12 +715,12 @@
     {
       "name": "Sopra Steria",
       "count": 29,
-      "golden": 10
+      "golden": 11
     },
     {
       "name": "Capgemini",
       "count": 26,
-      "golden": 4
+      "golden": 5
     },
     {
       "name": "SVA System Vertrieb Alexander GmbH",
@@ -1635,7 +1635,7 @@
     {
       "name": "Rabobank",
       "count": 2,
-      "golden": 0
+      "golden": 1
     },
     {
       "name": "Swisscom AG",
@@ -2590,7 +2590,7 @@
     {
       "name": "Redcare Pharmacy",
       "count": 1,
-      "golden": 0
+      "golden": 1
     },
     {
       "name": "infraBuilder and BlackSwift",
@@ -2815,7 +2815,7 @@
     {
       "name": "GoodRequest",
       "count": 1,
-      "golden": 0
+      "golden": 1
     },
     {
       "name": "If P&C Insurance",
@@ -7435,7 +7435,7 @@
     {
       "name": "EPFL (Federal School of Technology in Lausanne)",
       "count": 1,
-      "golden": 0
+      "golden": 1
     },
     {
       "name": "SUE B.V.",
@@ -10259,7 +10259,7 @@
     {
       "name": "Tokyo",
       "count": 101,
-      "golden": 19,
+      "golden": 20,
       "country": "Japan",
       "flag": "🇯🇵"
     },
@@ -10301,7 +10301,7 @@
     {
       "name": "Oslo",
       "count": 44,
-      "golden": 12,
+      "golden": 13,
       "country": "Norway",
       "flag": "🇳🇴"
     },
@@ -10600,5 +10600,5 @@
       "flag": "🇩🇪"
     }
   ],
-  "generatedAt": "2026-12-14T12:59:36.893Z"
+  "generatedAt": "2026-12-15T19:07:28.234Z"
 }
