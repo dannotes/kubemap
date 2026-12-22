@@ -1,14 +1,14 @@
 {
-  "total": 4691,
-  "golden": 632,
-  "regular": 3801,
+  "total": 4692,
+  "golden": 640,
+  "regular": 3794,
   "ambassadors": 302,
   "countryCount": 115,
   "topCountries": [
     {
       "name": "India",
-      "count": 465,
-      "golden": 44,
+      "count": 466,
+      "golden": 45,
       "flag": "🇮🇳"
     },
     {
@@ -20,19 +20,19 @@
     {
       "name": "Germany",
       "count": 275,
-      "golden": 50,
+      "golden": 51,
       "flag": "🇩🇪"
     },
     {
       "name": "France",
       "count": 259,
-      "golden": 25,
+      "golden": 26,
       "flag": "🇫🇷"
     },
     {
       "name": "Netherlands",
       "count": 223,
-      "golden": 30,
+      "golden": 31,
       "flag": "🇳🇱"
     },
     {
@@ -50,7 +50,7 @@
     {
       "name": "Poland",
       "count": 160,
-      "golden": 20,
+      "golden": 22,
       "flag": "🇵🇱"
     },
     {
@@ -104,13 +104,13 @@
     {
       "name": "Norway",
       "count": 80,
-      "golden": 23,
+      "golden": 24,
       "flag": "🇳🇴"
     },
     {
       "name": "Australia",
       "count": 72,
-      "golden": 8,
+      "golden": 9,
       "flag": "🇦🇺"
     },
     {
@@ -710,12 +710,12 @@
     {
       "name": "Amazon Web Services",
       "count": 32,
-      "golden": 3
+      "golden": 4
     },
     {
       "name": "Sopra Steria",
       "count": 29,
-      "golden": 11
+      "golden": 12
     },
     {
       "name": "Capgemini",
@@ -3309,6 +3309,11 @@
     },
     {
       "name": "Vail Systems",
+      "count": 1,
+      "golden": 0
+    },
+    {
+      "name": "R System International Ltd.",
       "count": 1,
       "golden": 0
     },
@@ -7510,7 +7515,7 @@
     {
       "name": "ventx GmbH",
       "count": 1,
-      "golden": 0
+      "golden": 1
     },
     {
       "name": "mnemonic",
@@ -10328,7 +10333,7 @@
     {
       "name": "Bengaluru",
       "count": 71,
-      "golden": 8,
+      "golden": 9,
       "country": "India",
       "flag": "🇮🇳"
     },
@@ -10356,7 +10361,7 @@
     {
       "name": "Oslo",
       "count": 44,
-      "golden": 13,
+      "golden": 14,
       "country": "Norway",
       "flag": "🇳🇴"
     },
@@ -10461,7 +10466,7 @@
     {
       "name": "Munich",
       "count": 30,
-      "golden": 6,
+      "golden": 7,
       "country": "Germany",
       "flag": "🇩🇪"
     },
@@ -10538,7 +10543,7 @@
     {
       "name": "Toulouse",
       "count": 21,
-      "golden": 1,
+      "golden": 2,
       "country": "France",
       "flag": "🇫🇷"
     },
@@ -10629,7 +10634,7 @@
     {
       "name": "Sydney",
       "count": 15,
-      "golden": 2,
+      "golden": 3,
       "country": "Australia",
       "flag": "🇦🇺"
     },
@@ -10655,5 +10660,5 @@
       "flag": "🇩🇪"
     }
   ],
-  "generatedAt": "2026-12-21T04:33:04.128Z"
+  "generatedAt": "2026-12-22T06:08:08.555Z"
 }
