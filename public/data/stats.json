@@ -1,7 +1,7 @@
 {
-  "total": 4692,
+  "total": 4691,
   "golden": 640,
-  "regular": 3794,
+  "regular": 3793,
   "ambassadors": 302,
   "countryCount": 115,
   "topCountries": [
@@ -115,7 +115,7 @@
     },
     {
       "name": "Taiwan",
-      "count": 69,
+      "count": 68,
       "golden": 9,
       "flag": "🇹🇼"
     },
@@ -1834,11 +1834,6 @@
     },
     {
       "name": "Macquarie Group",
-      "count": 2,
-      "golden": 0
-    },
-    {
-      "name": "Dynasafe",
       "count": 2,
       "golden": 0
     },
@@ -5474,6 +5469,11 @@
     },
     {
       "name": "Mondrian AI",
+      "count": 1,
+      "golden": 0
+    },
+    {
+      "name": "Dynasafe",
       "count": 1,
       "golden": 0
     },
@@ -10660,5 +10660,5 @@
       "flag": "🇩🇪"
     }
   ],
-  "generatedAt": "2026-12-23T05:22:34.753Z"
+  "generatedAt": "2026-12-24T05:28:34.178Z"
 }
