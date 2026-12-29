@@ -1,13 +1,13 @@
 {
-  "total": 4744,
+  "total": 4741,
   "golden": 640,
-  "regular": 3846,
+  "regular": 3843,
   "ambassadors": 302,
   "countryCount": 115,
   "topCountries": [
     {
       "name": "India",
-      "count": 468,
+      "count": 467,
       "golden": 45,
       "flag": "🇮🇳"
     },
@@ -115,7 +115,7 @@
     },
     {
       "name": "Taiwan",
-      "count": 69,
+      "count": 68,
       "golden": 9,
       "flag": "🇹🇼"
     },
@@ -127,7 +127,7 @@
     },
     {
       "name": "China",
-      "count": 56,
+      "count": 55,
       "golden": 7,
       "flag": "🇨🇳"
     },
@@ -1853,11 +1853,6 @@
       "golden": 0
     },
     {
-      "name": "Dynasafe",
-      "count": 2,
-      "golden": 0
-    },
-    {
       "name": "Saxo Bank",
       "count": 2,
       "golden": 1
@@ -3344,11 +3339,6 @@
     },
     {
       "name": "Vail Systems",
-      "count": 1,
-      "golden": 0
-    },
-    {
-      "name": "R System International Ltd.",
       "count": 1,
       "golden": 0
     },
@@ -5529,6 +5519,11 @@
     },
     {
       "name": "Mondrian AI",
+      "count": 1,
+      "golden": 0
+    },
+    {
+      "name": "Dynasafe",
       "count": 1,
       "golden": 0
     },
@@ -7979,11 +7974,6 @@
     },
     {
       "name": "Knowit Solutions Oy",
-      "count": 1,
-      "golden": 0
-    },
-    {
-      "name": "Tongxin Micro Co.",
       "count": 1,
       "golden": 0
     },
@@ -10775,5 +10765,5 @@
       "flag": "🇩🇪"
     }
   ],
-  "generatedAt": "2026-12-28T05:21:41.642Z"
+  "generatedAt": "2026-12-29T06:31:45.183Z"
 }
