@@ -1,7 +1,7 @@
 {
-  "total": 4741,
-  "golden": 640,
-  "regular": 3843,
+  "total": 4742,
+  "golden": 644,
+  "regular": 3840,
   "ambassadors": 302,
   "countryCount": 115,
   "topCountries": [
@@ -14,7 +14,7 @@
     {
       "name": "United States",
       "count": 404,
-      "golden": 68,
+      "golden": 69,
       "flag": "🇺🇸"
     },
     {
@@ -32,7 +32,7 @@
     {
       "name": "Netherlands",
       "count": 228,
-      "golden": 31,
+      "golden": 33,
       "flag": "🇳🇱"
     },
     {
@@ -122,12 +122,12 @@
     {
       "name": "Italy",
       "count": 64,
-      "golden": 10,
+      "golden": 11,
       "flag": "🇮🇹"
     },
     {
       "name": "China",
-      "count": 55,
+      "count": 56,
       "golden": 7,
       "flag": "🇨🇳"
     },
@@ -975,7 +975,7 @@
     {
       "name": "ControlPlane",
       "count": 4,
-      "golden": 0
+      "golden": 1
     },
     {
       "name": "Nokia",
@@ -1255,7 +1255,7 @@
     {
       "name": "Techforce1",
       "count": 3,
-      "golden": 1
+      "golden": 2
     },
     {
       "name": "Thales",
@@ -4045,7 +4045,7 @@
     {
       "name": "O'Reilly Media",
       "count": 1,
-      "golden": 0
+      "golden": 1
     },
     {
       "name": "Pinnacle Distribution Lanka Pvt Ltd",
@@ -7978,6 +7978,11 @@
       "golden": 0
     },
     {
+      "name": "Tongxin Micro Co.",
+      "count": 1,
+      "golden": 0
+    },
+    {
       "name": "Touch Consulting",
       "count": 1,
       "golden": 1
@@ -10765,5 +10770,5 @@
       "flag": "🇩🇪"
     }
   ],
-  "generatedAt": "2026-12-29T06:31:45.183Z"
+  "generatedAt": "2026-12-30T05:31:55.735Z"
 }
