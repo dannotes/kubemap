@@ -1,13 +1,13 @@
 {
-  "total": 4742,
+  "total": 4744,
   "golden": 644,
-  "regular": 3840,
+  "regular": 3842,
   "ambassadors": 302,
   "countryCount": 115,
   "topCountries": [
     {
       "name": "India",
-      "count": 467,
+      "count": 468,
       "golden": 45,
       "flag": "🇮🇳"
     },
@@ -115,7 +115,7 @@
     },
     {
       "name": "Taiwan",
-      "count": 68,
+      "count": 69,
       "golden": 9,
       "flag": "🇹🇼"
     },
@@ -1853,6 +1853,11 @@
       "golden": 0
     },
     {
+      "name": "Dynasafe",
+      "count": 2,
+      "golden": 0
+    },
+    {
       "name": "Saxo Bank",
       "count": 2,
       "golden": 1
@@ -3339,6 +3344,11 @@
     },
     {
       "name": "Vail Systems",
+      "count": 1,
+      "golden": 0
+    },
+    {
+      "name": "R System International Ltd.",
       "count": 1,
       "golden": 0
     },
@@ -5519,11 +5529,6 @@
     },
     {
       "name": "Mondrian AI",
-      "count": 1,
-      "golden": 0
-    },
-    {
-      "name": "Dynasafe",
       "count": 1,
       "golden": 0
     },
@@ -10770,5 +10775,5 @@
       "flag": "🇩🇪"
     }
   ],
-  "generatedAt": "2026-12-30T05:31:55.735Z"
+  "generatedAt": "2026-12-31T05:36:14.167Z"
 }
